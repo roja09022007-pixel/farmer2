@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Crop</title>
+
+    <link rel="stylesheet" href="addcrop.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="background-glow"></div>
+
+    <div class="container">
+
+        <div class="crop-card">
+
+            <h1>🌾 Add Crop</h1>
+
+            <form id="cropForm">
+
+                <input type="text" id="farmerName" placeholder="Farmer Name" required>
+
+                <input type="text" id="place" placeholder="Place" required>
+
+                <input type="tel" id="phone" placeholder="Phone Number" required>
+
+                <input type="text" id="cropName" placeholder="Crop Name" required>
+
+                <textarea id="cropDetails"
+                    placeholder="Crop Details"
+                    rows="4"
+                    required></textarea>
+
+                <input type="number"
+                    id="stock"
+                    placeholder="Available Stock (KG)"
+                    required>
+
+                <input type="number"
+                    id="price"
+                    placeholder="Cost Per KG (₹)"
+                    required>
+
+                <button type="submit">
+                    Add Crop
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <div id="popup" class="popup">
+        Crop Added Successfully ✅
+    </div>
+
+    <script src="addcrop.js"></script>
+
+</body>
+
+</html>

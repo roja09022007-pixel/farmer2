@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farmer Registration</title>
+
+    <link rel="stylesheet" href="register.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="background-glow"></div>
+
+    <div class="register-container">
+
+        <div class="register-card">
+
+            <div class="icon">
+                👨‍🌾
+            </div>
+
+            <h1>Farmer Registration</h1>
+
+            <form id="registerForm">
+
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="Enter Username"
+                    required>
+
+                <input
+                    type="tel"
+                    id="phone"
+                    placeholder="Enter Phone Number"
+                    required>
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter Password"
+                    required>
+
+                <button type="submit">
+                    Register
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <!-- Popup -->
+
+    <div id="popup" class="popup">
+        Registration Successful ✅
+    </div>
+
+    <script src="register.js"></script>
+
+</body>
+
+</html>

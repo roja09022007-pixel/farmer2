@@ -1,0 +1,177 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:
+    linear-gradient(
+    135deg,
+    #000000,
+    #021902,
+    #064d06,
+    #000000);
+
+    padding:30px;
+}
+
+.background-glow{
+
+    position:fixed;
+
+    width:600px;
+    height:600px;
+
+    background:#00ff66;
+
+    filter:blur(220px);
+
+    opacity:0.15;
+
+    top:-150px;
+    right:-150px;
+}
+
+.container{
+
+    width:100%;
+    display:flex;
+    justify-content:center;
+}
+
+.crop-card{
+
+    width:600px;
+
+    background:rgba(255,255,255,0.05);
+
+    backdrop-filter:blur(15px);
+
+    border:2px solid rgba(0,255,128,0.4);
+
+    border-radius:25px;
+
+    padding:35px;
+
+    box-shadow:
+    0 0 25px rgba(0,255,128,0.3);
+}
+
+.crop-card h1{
+
+    text-align:center;
+
+    color:#00ff88;
+
+    margin-bottom:25px;
+
+    text-shadow:0 0 15px #00ff88;
+}
+
+input,
+textarea{
+
+    width:100%;
+
+    padding:15px;
+
+    margin:10px 0;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:12px;
+
+    background:rgba(255,255,255,0.08);
+
+    color:white;
+
+    border:1px solid rgba(0,255,128,0.3);
+}
+
+input::placeholder,
+textarea::placeholder{
+
+    color:#b6ffcf;
+}
+
+textarea{
+
+    resize:none;
+}
+
+button{
+
+    width:100%;
+
+    padding:16px;
+
+    margin-top:15px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#00cc66;
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+button:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:
+    0 0 20px #00ff88;
+}
+
+.popup{
+
+    position:fixed;
+
+    top:30px;
+    right:-400px;
+
+    background:#00cc66;
+
+    color:white;
+
+    padding:18px 30px;
+
+    border-radius:10px;
+
+    font-weight:600;
+
+    transition:0.5s;
+}
+
+.popup.show{
+
+    right:20px;
+}
+
+@media(max-width:768px){
+
+    .crop-card{
+
+        width:100%;
+    }
+}

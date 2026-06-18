@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farmer Dashboard</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="background-glow"></div>
+
+    <div class="dashboard-container">
+
+        <div class="profile-card">
+
+            <div class="profile-icon">
+                👨‍🌾
+            </div>
+
+            <h1>My Profile</h1>
+
+            <div class="profile-info">
+
+                <p>
+                    <strong>Username :</strong>
+                    <span id="username"></span>
+                </p>
+
+                <p>
+                    <strong>Phone :</strong>
+                    <span id="phone"></span>
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="action-buttons">
+
+            <button onclick="goAddCrop()">
+                🌾 Add Crop
+            </button>
+
+            <button onclick="goStockList()">
+                📦 My Stock List
+            </button>
+
+            <button class="logout-btn" onclick="logout()">
+                🚪 Logout
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="dashboard.js"></script>
+
+</body>
+
+</html>

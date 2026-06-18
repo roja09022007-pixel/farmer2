@@ -1,0 +1,224 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    min-height:100vh;
+
+    background:
+    linear-gradient(
+    135deg,
+    #000000,
+    #021902,
+    #064d06,
+    #000000);
+
+    padding:30px;
+
+    color:white;
+}
+
+.background-glow{
+
+    position:fixed;
+
+    width:650px;
+    height:650px;
+
+    background:#00ff66;
+
+    filter:blur(250px);
+
+    opacity:0.12;
+
+    top:-150px;
+    right:-150px;
+
+    z-index:-1;
+}
+
+.container{
+
+    max-width:1400px;
+    margin:auto;
+}
+
+h1{
+
+    text-align:center;
+
+    color:#00ff88;
+
+    margin-bottom:30px;
+
+    font-size:40px;
+
+    text-shadow:
+    0 0 15px #00ff88;
+}
+
+.search-section{
+
+    text-align:center;
+
+    margin-bottom:35px;
+}
+
+.search-section input{
+
+    width:100%;
+    max-width:500px;
+
+    padding:15px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:12px;
+
+    background:
+    rgba(255,255,255,0.08);
+
+    color:white;
+
+    border:
+    1px solid rgba(0,255,128,0.3);
+
+    font-size:16px;
+}
+
+.search-section input::placeholder{
+
+    color:#c8ffd9;
+}
+
+#cropContainer{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(340px,1fr));
+
+    gap:25px;
+}
+
+.crop-card{
+
+    background:
+    rgba(255,255,255,0.05);
+
+    backdrop-filter:blur(15px);
+
+    border:
+    2px solid rgba(0,255,128,0.4);
+
+    border-radius:20px;
+
+    padding:25px;
+
+    box-shadow:
+    0 0 20px rgba(0,255,128,0.25);
+
+    transition:0.3s;
+}
+
+.crop-card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:
+    0 0 30px rgba(0,255,128,0.5);
+}
+
+.crop-card h2{
+
+    color:#00ff88;
+
+    margin-bottom:15px;
+}
+
+.crop-card p{
+
+    margin:8px 0;
+
+    color:#f0fff0;
+}
+
+.call-btn{
+
+    width:100%;
+
+    display:block;
+
+    text-align:center;
+
+    margin-top:18px;
+
+    padding:12px;
+
+    background:#00cc66;
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:10px;
+
+    font-weight:600;
+
+    transition:0.3s;
+}
+
+.call-btn:hover{
+
+    box-shadow:
+    0 0 15px #00ff88;
+}
+
+.back-home{
+
+    text-align:center;
+
+    margin-top:40px;
+}
+
+.back-home button{
+
+    padding:15px 30px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#00cc66;
+
+    color:white;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.back-home button:hover{
+
+    box-shadow:
+    0 0 15px #00ff88;
+}
+
+.no-data{
+
+    text-align:center;
+
+    font-size:22px;
+
+    color:#cccccc;
+
+    margin-top:50px;
+}

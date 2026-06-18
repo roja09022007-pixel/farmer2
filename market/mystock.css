@@ -1,0 +1,187 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    min-height:100vh;
+
+    background:
+    linear-gradient(
+    135deg,
+    #000000,
+    #021902,
+    #064d06,
+    #000000);
+
+    padding:30px;
+
+    color:white;
+}
+
+.background-glow{
+
+    position:fixed;
+
+    width:600px;
+    height:600px;
+
+    background:#00ff66;
+
+    filter:blur(220px);
+
+    opacity:0.12;
+
+    top:-150px;
+    right:-150px;
+
+    z-index:-1;
+}
+
+.container{
+
+    max-width:1200px;
+    margin:auto;
+}
+
+h1{
+
+    text-align:center;
+
+    color:#00ff88;
+
+    margin-bottom:40px;
+
+    text-shadow:0 0 15px #00ff88;
+}
+
+#cropContainer{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(320px,1fr));
+
+    gap:25px;
+}
+
+.crop-card{
+
+    background:
+    rgba(255,255,255,0.05);
+
+    backdrop-filter:blur(15px);
+
+    border:
+    2px solid rgba(0,255,128,0.4);
+
+    border-radius:20px;
+
+    padding:25px;
+
+    box-shadow:
+    0 0 20px rgba(0,255,128,0.25);
+
+    transition:0.3s;
+}
+
+.crop-card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:
+    0 0 25px rgba(0,255,128,0.5);
+}
+
+.crop-card h2{
+
+    color:#00ff88;
+
+    margin-bottom:15px;
+}
+
+.crop-card p{
+
+    margin:8px 0;
+
+    color:#e5ffe5;
+}
+
+.remove-btn{
+
+    width:100%;
+
+    margin-top:20px;
+
+    padding:12px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#ff4444;
+
+    color:white;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.remove-btn:hover{
+
+    background:#ff2222;
+
+    box-shadow:
+    0 0 15px #ff4444;
+}
+
+.back-btn-container{
+
+    text-align:center;
+
+    margin-top:40px;
+}
+
+.back-btn-container button{
+
+    padding:14px 30px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#00cc66;
+
+    color:white;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.back-btn-container button:hover{
+
+    box-shadow:
+    0 0 15px #00ff88;
+}
+
+.no-data{
+
+    text-align:center;
+
+    font-size:20px;
+
+    color:#cccccc;
+
+    margin-top:50px;
+}

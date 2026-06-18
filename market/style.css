@@ -1,0 +1,227 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    min-height:100vh;
+
+    background:
+    linear-gradient(
+        135deg,
+        #000000,
+        #021902,
+        #064d06,
+        #000000
+    );
+
+    color:white;
+
+    overflow-x:hidden;
+}
+
+.bg-glow{
+
+    position:fixed;
+
+    width:700px;
+    height:700px;
+
+    background:#00ff66;
+
+    filter:blur(250px);
+
+    opacity:0.12;
+
+    top:-200px;
+    right:-200px;
+
+    z-index:-1;
+}
+
+header{
+
+    text-align:center;
+
+    padding-top:60px;
+}
+
+header h1{
+
+    font-size:4rem;
+
+    color:#00ff88;
+
+    text-shadow:
+    0 0 20px #00ff88,
+    0 0 40px #00ff88;
+}
+
+header p{
+
+    margin-top:10px;
+
+    color:#d7ffd7;
+
+    font-size:18px;
+}
+
+.marquee-section{
+
+    width:95%;
+
+    margin:40px auto;
+}
+
+.marquee-section marquee{
+
+    margin:10px 0;
+
+    padding:14px;
+
+    border-radius:12px;
+
+    background:
+    rgba(255,255,255,0.05);
+
+    backdrop-filter:blur(15px);
+
+    border:
+    2px solid rgba(0,255,128,0.4);
+
+    color:#caffd9;
+
+    font-weight:500;
+
+    box-shadow:
+    0 0 15px rgba(0,255,128,0.2);
+}
+
+.cards-section{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:40px;
+
+    flex-wrap:wrap;
+
+    margin-top:70px;
+
+    padding:20px;
+}
+
+.card{
+
+    width:280px;
+
+    padding:35px;
+
+    text-align:center;
+
+    background:
+    rgba(255,255,255,0.05);
+
+    backdrop-filter:blur(15px);
+
+    border:
+    2px solid rgba(0,255,128,0.4);
+
+    border-radius:25px;
+
+    cursor:pointer;
+
+    transition:0.4s;
+
+    box-shadow:
+    0 0 20px rgba(0,255,128,0.2);
+}
+
+.card:hover{
+
+    transform:
+    translateY(-10px);
+
+    box-shadow:
+    0 0 30px #00ff88;
+}
+
+.icon{
+
+    font-size:60px;
+
+    margin-bottom:15px;
+}
+
+.card h2{
+
+    color:#00ff88;
+
+    margin-bottom:10px;
+}
+
+.card p{
+
+    color:#e5ffe5;
+}
+
+.features{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+    margin-top:70px;
+
+    padding:20px;
+}
+
+.feature-box{
+
+    padding:15px 25px;
+
+    border-radius:12px;
+
+    background:
+    rgba(255,255,255,0.05);
+
+    border:
+    1px solid rgba(0,255,128,0.3);
+
+    box-shadow:
+    0 0 10px rgba(0,255,128,0.2);
+}
+
+footer{
+
+    text-align:center;
+
+    margin-top:80px;
+
+    padding:25px;
+
+    color:#c7ffc7;
+}
+
+@media(max-width:768px){
+
+    header h1{
+
+        font-size:3rem;
+    }
+
+    .card{
+
+        width:90%;
+    }
+}
